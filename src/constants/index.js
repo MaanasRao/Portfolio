@@ -132,7 +132,7 @@ const experiences = [
   },
 
   {
-    title: "AI Engineer (Freelance)",
+    title: "Student AI Engineer (Freelance)",
     company_name: "CognitiveScore AI · Remote",
     icon: cognitive,
     iconBg: "#E6DEDD",
