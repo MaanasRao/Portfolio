@@ -1,36 +1,28 @@
 import {
   aiml,
-  javascript,
-  typescript,
-  html,
-  css,
-  reactjs,
+  dataanalytics,
+  bi,
+  Analytics,
   python,
-  tailwind,
-  nodejs,
-  mongodb,
-  git,
   mysql,
+  powerbi,
+  tableau,
+  databricks,
+  dbt,
+  aws,
+  mongodb,
   docker,
-  luharia,
+  git,
+  zappy,
+  ghg,
   healthrisk,
-  stockanalyzer,
   footballpredictor,
-  macfind,
   liveability,
-  lifelink,
   neurovault,
   sentitrade,
-  threejs,
-  developer,
-  dataanalytics,
-  contentcreator,
-  twitch,
-  youtube,
-  zappy,
-
-  
+  cognitive,
 } from "../assets";
+
 
 export const navLinks = [
   {
@@ -54,125 +46,78 @@ export const navLinks = [
 
 const services = [
   {
-    title: "Full Stack Developer",
-    icon: developer,
-    glow: "cyan",
-  },
-  {
     title: "Data Analyst",
     icon: dataanalytics,
     glow: "magenta",
+  },
+  {
+    title: "BI & Dashboards",
+    icon: bi, 
+    glow: "yellow",
+  },
+  {
+    title: "Analytics Engineering",
+    icon: Analytics, 
+    glow: "cyan",
   },
   {
     title: "AI ML",
     icon: aiml,
     glow: "violet",
   },
-  {
-    title: "Content Creator",
-    icon: contentcreator,
-    glow: "yellow",
-  },
 ];
 
 
+
 const technologies = [
+  // Row 1 — Core Data & Analytics
   {
-    name: "HTML",
-    icon: html,
-  },
-  {
-    name: "CSS 3",
-    icon: css,
-  },
-  {
-    name: "JavaScript", 
-    icon: javascript,
-  },
-  {
-    name: "TypeScript", 
-    icon: typescript,
-  },
-  {
-    name: "React JS",
-    icon: reactjs,
-  },
-  {
-    name: "python",
+    name: "Python",
     icon: python,
   },
   {
-    name: "Tailwind CSS", 
-    icon: tailwind,
+    name: "SQL",
+    icon: mysql,
   },
   {
-    name: "Node JS", 
-    icon: nodejs,
+    name: "Power BI",
+    icon: powerbi, 
+  },
+  {
+    name: "Tableau",
+    icon: tableau, 
+  },
+  {
+    name: "Databricks",
+    icon: databricks, 
+  },
+
+  // Row 2 — Engineering & Cloud
+  {
+    name: "dbt",
+    icon: dbt, 
+  },
+  {
+    name: "AWS",
+    icon: aws, 
   },
   {
     name: "MongoDB",
     icon: mongodb,
   },
   {
-    name: "Three JS",
-    icon: threejs,
-  },
-  {
-    name: "git",
-    icon: git,
-  },
-  {
-    name: "mysql", 
-    icon: mysql,
-  },
-  {
-    name: "docker",
+    name: "Docker",
     icon: docker,
+  },
+  {
+    name: "Git",
+    icon: git,
   },
 ];
 
-const experiences = [
-  {
-    title: "Twitch affiliate",
-    company_name: "Twitch",
-    icon: twitch,
-    iconBg: "#383E56",
-    date: "Jun 2020 - Present",
-    points: [
-      "Designed and executed weekly video stream content on Twitch.tv.",
-      "Create and implement strategies to actively engage with viewers during live streams, including chat interaction,shoutouts, and participation in community activities.",
-      "Built and maintained an engaged social media following",
-      "Utilize analytics tools to track viewer engagement, gather insights, and make data-driven recommendations for improvement.",
-    ],
-  },
-  {
-    title: "Content Creator & Youtube Partner",
-    company_name: "YouTube",
-    icon: youtube,
-    iconBg: "#383E56",
-    date: "Jun 2020 - Present",
-    points: [
-      "Grew a YouTube channel to over 600k total views and 1k subscribers, achieving Partner status and monetizing content successfully.",
-      "Implement creative editing techniques to enhance video appeal and encourage subscriber growth.",
-      "Ensure timely delivery of edited videos, maintaining a regular upload schedule to keep the audience engaged.",
-      "Utilize audience feedback to make data-driven decisions on editing styles, content themes, and overall video strategy",
-    ],
-  },
-  {
-    title: "Social Media Intern",
-    company_name: "Luharia Technologies Pvt Ltd ",
-    icon: luharia,
-    iconBg: "#383E56",
-    date: "Apr 2023 - Jul 2023",
-    points: [
-      "Create paid and organic content to publish on Instagram, Facebook, Twitter and YouTube",
-      "Created and sent the company’s weekly newsletter via Mailchimp to a subscriber list of 1000 achieving an open rate of 26%.",
-      "Manage accounts and track content performance using social media marketing tools including Google Analytics,Facebook Insights and Hootsuite.",
-      "Researched the Fintecg industry to identify trends, enabling channel partners to increase targeted marketing initiatives by 12%.",
-      "Oversee Assist with the planning and execution of a social media campaign leading to a 10% increase in traffic to the company website over a 3-month period.",
 
-    ],
-  },
+
+const experiences = [
   {
     title: "Data Analyst Intern",
     company_name: "zappycareapp",
@@ -180,30 +125,43 @@ const experiences = [
     iconBg: "#E6DEDD",
     date: "May 2025 - Aug 2025",
     points: [
-      "Extract patient and transaction data from partners, APIs, and spreadsheets. ",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Clean and format insurance claims and receipts (fix missing details, remove duplicates). ",
-      "Use SQL, Mongo Queries, Python, and Excel for data analysis and reporting. ",
-      "Create reports and visualizations to track claims and payment trends and prepare summaries and presentations for internal teams and external partners. ",
+      "Automated reporting workflows in Python (Pandas, NumPy), cutting turnaround time by 30%. ",
+      "Built Tableau and Power BI dashboards tracking 10k+ monthly transactions to flag claim anomalies.",
+      "Optimized SQL queries (-40% runtime) and standardized multi-source Excel inputs. ",
     ],
   },
+
+  {
+    title: "AI Engineer (Freelance)",
+    company_name: "CognitiveScore AI · Remote",
+    icon: cognitive,
+    iconBg: "#E6DEDD",
+    date: "June 2026 – Aug 2026",
+    points: [
+      "Built a RAG-based LLM chatbot (LangChain, Python) that turns cognitive assessment data into personalized improvement recommendations. ",
+      "Implemented 3 Python cognitive assessment games (memory, attention, pattern recognition), owning game logic from prototype to integration.",
+      "Partnered with the founding team to translate product requirements into technical specs for AI features.",
+    ],
+  }
+
 ];
 
 
 const projects = [
+
   {
-    name: "NeuroVault",
+    name: "Canadian GHG Analytics",
     description:
-      "A caregiver-assisted memory system with voice interaction. Acts as a 'second brain' for patients, using semantic search to answer the questions aloud.",
+      "dbt & Databricks pipeline transforming 2005–2040 Canadian emissions into a star schema for Power BI target tracking.",                                         
     tags: [
-      { name: "DeltaHacks 2026", color: "green-text-gradient" },
-      { name: "fastapi", color: "blue-text-gradient" },
-      { name: "deepface", color: "pink-text-gradient" },
+      { name: "dbt", color: "green-text-gradient" },
+      { name: "databricks", color: "blue-text-gradient" },
+      { name: "powerbi", color: "pink-text-gradient" },
     ],
-    image: neurovault, 
-    source_code_link: "https://github.com/SoorajKM1/NeuroVault", 
-    live_demo_link: "", 
+    image: ghg,
+    source_code_link: "https://github.com/MaanasRao/canadian-ghg-analytics", 
   },
+
   {
     name: "SentiTrade",
     description:
@@ -216,6 +174,21 @@ const projects = [
     image: sentitrade, 
     source_code_link: "https://github.com/glauuucoma/mchacks2026", 
   },
+
+  {
+    name: "NeuroVault",
+    description:
+      "Voice-enabled memory assistant acting as a 'second brain' for patients, using semantic search to answer questions aloud.",
+    tags: [
+      { name: "DeltaHacks 2026", color: "green-text-gradient" },
+      { name: "fastapi", color: "blue-text-gradient" },
+      { name: "deepface", color: "pink-text-gradient" },
+    ],
+    image: neurovault, 
+    source_code_link: "https://github.com/SoorajKM1/NeuroVault", 
+    live_demo_link: "", 
+  },
+ 
   {
     name: "Livability",
     description:
@@ -228,32 +201,6 @@ const projects = [
     image: liveability,
     live_demo_link: "https://appetize.io/app/b_im3o2k77ututmdwx642ai57cmm",
     source_code_link: "https://github.com/MaanasRao/Liveability",
-  },
-  {
-    name: "Life-Link Live",
-    description:
-      "An offline-first disaster response web app. Simulates a mobile emergency tool to report hazards, find shelters, and sync data locally without internet.",
-    tags: [
-      { name: "react", color: "blue-text-gradient" },
-      { name: "tailwind", color: "pink-text-gradient" },
-      { name: "leaflet", color: "green-text-gradient" },
-    ],
-    image: lifelink,
-    source_code_link: "https://github.com/Saahil-Gupta/MEC--2025",
-    live_demo_link: "https://life-link-live.vercel.app/",
-  },
-  {
-    name: "Stock Analyzer",
-    description:
-      "A quantitative dashboard allowing users to visualize stock performance, calculate returns, and analyze risk metrics using mathematical modeling.",
-    tags: [
-      { name: "python", color: "blue-text-gradient" },
-      { name: "streamlit", color: "green-text-gradient" },
-      { name: "yfinance", color: "pink-text-gradient" },
-    ],
-    image: stockanalyzer,
-    source_code_link: "https://github.com/MaanasRao/stock-analyzer",
-    live_demo_link: "https://stock-analyzer-49dn.onrender.com",
   },
   {
     name: "Football Predictor",

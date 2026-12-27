@@ -10,7 +10,7 @@ const StarWrapper = (Component, idName) =>
         variants={staggerContainer()}
         initial="hidden"
         animate="show"
-        className={`${styles.padding} max-w-7xl mx-auto relative overflow-visible`}
+        className={`${styles.padding} max-w-7xl 2xl:max-w-[1440px] mx-auto relative overflow-visible`}
       >
         <Component />
       </motion.section>

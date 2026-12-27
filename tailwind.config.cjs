@@ -15,7 +15,7 @@ module.exports = {
         "white-100": "#f1f5f9",    // soft white-blue
       },
       boxShadow: {
-        card: "0px 35px 120px -15px rgba(139, 92, 246, 0.4)", // purple glow
+        card: "0 20px 45px -15px rgba(2, 6, 23, 0.75)",
       },
       screens: {
         xs: "450px",

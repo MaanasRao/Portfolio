@@ -4,7 +4,7 @@ import { technologies } from "../constants";
 
 const Tech = () => {
   return (
-    <div className="flex flex-row flex-wrap justify-center gap-10">
+    <div className="grid grid-cols-2 sm:grid-cols-5 gap-10 place-items-center max-w-4xl mx-auto">
       {technologies.map((technology) => (
         <div
           key={technology.name}
@@ -13,15 +13,15 @@ const Tech = () => {
           <img
             src={technology.icon}
             alt={technology.name}
-            className="w-full h-full object-contain drop-shadow-[0_0_10px_cyan]"
+            className="w-full h-full object-contain transition-all duration-300 group-hover:drop-shadow-[0_0_8px_rgba(34,211,238,0.45)]"
           />
-          
+
           {/* Tooltip */}
           <span
             className="absolute bottom-[-28px] left-1/2 -translate-x-1/2 
-              bg-black text-white text-xs px-2 py-1 rounded 
-              border border-cyan-400 shadow-[0_0_8px_rgba(0,255,255,0.8)]
-              opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+              bg-black/90 text-white text-xs px-2 py-1 rounded 
+              border border-cyan-400/50 whitespace-nowrap
+              opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"
           >
             {technology.name}
           </span>
